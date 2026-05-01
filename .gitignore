@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+workspace/sessions/
+*.egg-info/
+dist/
+build/
